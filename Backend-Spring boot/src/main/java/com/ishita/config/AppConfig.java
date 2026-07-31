@@ -31,7 +31,7 @@ import java.util.List;
 public class AppConfig {
     @Autowired
     private JwtConstant jwtConstant;
-	@Value("${app.cors.allowed-origins:http://localhost:3000,http://localhost:5173,http://localhost:5174,http://localhost:4200}")
+	@Value("${app.cors.allowed-origins:http://localhost:3000,http://localhost:5173,http://localhost:5174,http://localhost:4200,https://trading-nova-a-trading-platform-dusky.vercel.app/}")
 	private String allowedOriginsStr;
 	
 	 @Bean
